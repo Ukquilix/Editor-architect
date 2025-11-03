@@ -1,0 +1,5 @@
+{
+  "name": "Editorial Architect",
+  "description": "A self-contained Gemini AI application that reads any text and produces a comprehensive editorial report on its consistency, structure, and voice, offering suggestions for enhancement.",
+  "requestFramePermissions": []
+}
